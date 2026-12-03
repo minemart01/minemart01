@@ -27,8 +27,8 @@ const productStatus: Record<string, boolean> = {
   // ==========================================================================
   // SECTION 1: WOMEN'S ELEVATED ESSENTIALS
   // ==========================================================================
-  "s1-o1": false,
-  "s1-o1-i1": false,
+  "s1-o1": true,
+  "s1-o1-i1": true,
   "s1-o1-i2": false,
   "s1-o1-i3": false,
   "s1-o1-i4": false,
