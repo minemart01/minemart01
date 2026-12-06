@@ -106,12 +106,12 @@ const productStatus: Record<string, boolean> = {
   // ==========================================================================
   // SECTION 2: MEN'S MODERN CLASSICS
   // ==========================================================================
-  "s2-o1": false,
-  "s2-o1-i1": false,
-  "s2-o1-i2": false,
-  "s2-o1-i3": false,
-  "s2-o1-i4": false,
-  "s2-o1-i5": false,
+  "s2-o1": true,
+  "s2-o1-i1": true,
+  "s2-o1-i2": true,
+  "s2-o1-i3": true,
+  "s2-o1-i4": true,
+  "s2-o1-i5": true,
 
   "s2-o2": false,
   "s2-o2-i1": false,
