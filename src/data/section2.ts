@@ -19,7 +19,7 @@ export const section2Data: SectionData = {
   outfits: [
     {
       id: 's2-o1',
-      name: 'Korean Style Formal Outfit For Men - Blue Sweater Vest Combo Set',
+      name: 'Korean Style Formal Outfit For Men - Blue Sweater Vest Combo Set. ID M1',
       image: "/products/men/m.1/m.7.png",
       images: [
         'products/men/m.1/m.7.png',
