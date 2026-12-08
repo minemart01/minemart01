@@ -75,7 +75,7 @@ export const section2Data: SectionData = {
         {
           id: 's2-o1-i5',
           name: 'Black Leather Chelsea Boot',
-          price: '₹489',
+          price: '₹689',
           originalPrice: '₹949',
           image: 'products/men/m.1/m.9.png',
           productUrl: 'https://link.amazon/B056C0scI',
