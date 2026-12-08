@@ -27,16 +27,16 @@ const productStatus: Record<string, boolean> = {
   // ==========================================================================
   // HERO BANNERS
   // ==========================================================================
-  "banner1": true,
-  "banner2": true,
-  "banner3": true,
-  "banner4": true,
+  "banner1": false,
+  "banner2": false,
+  "banner3": false,
+  "banner4": false,
 
   // ==========================================================================
   // SECTION 1: WOMEN'S ELEVATED ESSENTIALS
   // ==========================================================================
-  "s1-o1": true,
-  "s1-o1-i1": true,
+  "s1-o1": false,
+  "s1-o1-i1": false,
   "s1-o1-i2": false,
   "s1-o1-i3": false,
   "s1-o1-i4": false,
